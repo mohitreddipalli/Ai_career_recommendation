@@ -1,0 +1,112 @@
+﻿{
+  "categories": {
+    "Programming Languages": {
+      "icon": "💻",
+      "description": "Core programming and scripting languages",
+      "skills": [
+        "python", "java", "c++", "c#", "javascript", "typescript", "ruby", "go", "rust",
+        "php", "swift", "kotlin", "scala", "r", "matlab", "perl", "vb.net", "objective-c"
+      ]
+    },
+    "Web Development": {
+      "icon": "🌐",
+      "description": "Frontend, backend, and full-stack web technologies",
+      "skills": [
+        "react", "next.js", "nextjs", "vue.js", "vuejs", "angular", "ember", "svelte",
+        "node.js", "nodejs", "express", "fastapi", "django", "flask", "spring boot",
+        "html", "css", "html5", "css3", "bootstrap", "tailwind", "material ui", "webpack"
+      ]
+    },
+    "Databases": {
+      "icon": "🗄️",
+      "description": "Database systems and data storage",
+      "skills": [
+        "sql", "mysql", "postgresql", "mongodb", "redis", "cassandra", "elasticsearch",
+        "firebase", "oracle", "sql server", "dynamodb", "neo4j", "sqlite", "mariadb"
+      ]
+    },
+    "Machine Learning & AI": {
+      "icon": "🤖",
+      "description": "ML, AI, and deep learning frameworks",
+      "skills": [
+        "machine learning", "deep learning", "nlp", "computer vision", "tensorflow", "pytorch",
+        "scikit-learn", "keras", "cv2", "opencv", "hugging face", "transformers", 
+        "bert", "gpt", "neural networks", "reinforcement learning", "llm"
+      ]
+    },
+    "Data Science": {
+      "icon": "📊",
+      "description": "Data analysis and visualization tools",
+      "skills": [
+        "pandas", "numpy", "scipy", "matplotlib", "seaborn", "plotly", "jupyter",
+        "data analysis", "data visualization", "statistical analysis", "eda"
+      ]
+    },
+    "Cloud & DevOps": {
+      "icon": "☁️",
+      "description": "Cloud platforms and DevOps tools",
+      "skills": [
+        "aws", "azure", "gcp", "docker", "kubernetes", "jenkins", "github actions",
+        "terraform", "ansible", "ci/cd", "linux", "bash", "git", "github", "gitlab", "bitbucket"
+      ]
+    },
+    "Data Engineering": {
+      "icon": "⚙️",
+      "description": "Data pipeline and ETL tools",
+      "skills": [
+        "apache spark", "hadoop", "hive", "pig", "etl", "data pipeline",
+        "apache kafka", "airflow", "dbt", "snowflake", "bigquery"
+      ]
+    },
+    "Business Intelligence": {
+      "icon": "📈",
+      "description": "BI and analytics platforms",
+      "skills": [
+        "power bi", "tableau", "looker", "qlik", "excel", "powerpoint",
+        "business intelligence", "analytics", "reporting"
+      ]
+    },
+    "Mobile Development": {
+      "icon": "📱",
+      "description": "Mobile app development frameworks",
+      "skills": [
+        "react native", "flutter", "xamarin", "ios", "android", "swift",
+        "kotlin", "mobile development"
+      ]
+    },
+    "Frameworks & Libraries": {
+      "icon": "📦",
+      "description": "Popular frameworks and libraries",
+      "skills": [
+        "spring", "hibernate", "junit", "mockito", "gradle", "maven",
+        "fastapi", "asyncio", "aiohttp", "celery", "rq", "soap", "rest api"
+      ]
+    },
+    "Soft Skills": {
+      "icon": "🤝",
+      "description": "Interpersonal and management skills",
+      "skills": [
+        "communication", "leadership", "teamwork", "problem solving",
+        "project management", "agile", "scrum", "kanban", "jira",
+        "time management", "critical thinking", "collaboration"
+      ]
+    },
+    "Specializations": {
+      "icon": "⭐",
+      "description": "Professional specializations",
+      "skills": [
+        "full stack", "backend development", "frontend development",
+        "devops", "blockchain", "cybersecurity", "information security",
+        "ai engineering", "data scientist", "ml engineer", "cloud architect"
+      ]
+    },
+    "Additional Tools": {
+      "icon": "🛠️",
+      "description": "Additional tools and platforms",
+      "skills": [
+        "rest api", "graphql", "swagger", "postman", "insomnia",
+        "slack", "confluence", "trello", "asana", "monday.com"
+      ]
+    }
+  }
+}

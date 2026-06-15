@@ -1,0 +1,115 @@
+﻿{
+  "domains": {
+    "Artificial Intelligence": {
+      "icon": "🤖",
+      "keywords": ["ai", "machine learning", "deep learning", "nlp", "computer vision", "llm", "neural", "gpt", "transformer"],
+      "job_titles": ["ML Engineer", "AI Engineer", "Data Scientist", "NLP Engineer", "AI Specialist"],
+      "internship_titles": ["AI Intern", "ML Intern", "Research Intern (AI)", "Data Scientist Intern"],
+      "required_skills": ["python", "tensorflow", "pytorch", "scikit-learn", "nlp", "deep learning"]
+    },
+    "Data Science": {
+      "icon": "📊",
+      "keywords": ["data science", "data analysis", "analytics", "business intelligence", "statistical"],
+      "job_titles": ["Data Scientist", "Data Analyst", "Analytics Engineer", "BI Developer"],
+      "internship_titles": ["Data Science Intern", "Data Analyst Intern", "Analytics Intern"],
+      "required_skills": ["python", "pandas", "sql", "tableau", "power bi", "data visualization"]
+    },
+    "Frontend Development": {
+      "icon": "🎨",
+      "keywords": ["frontend", "ui", "ux", "react", "vue", "angular", "javascript", "css", "html"],
+      "job_titles": ["Frontend Developer", "UI Developer", "Web Developer", "React Developer"],
+      "internship_titles": ["Frontend Intern", "UI/UX Intern", "Web Development Intern"],
+      "required_skills": ["javascript", "react", "html", "css", "typescript", "webpack"]
+    },
+    "Backend Development": {
+      "icon": "⚙️",
+      "keywords": ["backend", "server", "api", "database", "django", "fastapi", "spring", "node.js"],
+      "job_titles": ["Backend Developer", "API Developer", "Full Stack Developer", "Software Engineer"],
+      "internship_titles": ["Backend Intern", "Full Stack Intern", "API Development Intern"],
+      "required_skills": ["python", "java", "nodejs", "sql", "mongodb", "fastapi"]
+    },
+    "Full Stack Development": {
+      "icon": "🔗",
+      "keywords": ["full stack", "fullstack", "mern", "mean", "javascript", "frontend", "backend"],
+      "job_titles": ["Full Stack Developer", "Full Stack Engineer", "Web Developer"],
+      "internship_titles": ["Full Stack Intern", "Web Development Intern"],
+      "required_skills": ["javascript", "react", "nodejs", "sql", "mongodb", "python"]
+    },
+    "DevOps": {
+      "icon": "🚀",
+      "keywords": ["devops", "docker", "kubernetes", "ci/cd", "jenkins", "terraform", "aws", "azure", "gcp"],
+      "job_titles": ["DevOps Engineer", "Cloud Engineer", "Infrastructure Engineer", "Platform Engineer"],
+      "internship_titles": ["DevOps Intern", "Cloud Engineering Intern", "Infrastructure Intern"],
+      "required_skills": ["docker", "kubernetes", "aws", "terraform", "linux", "bash"]
+    },
+    "Cloud Architecture": {
+      "icon": "☁️",
+      "keywords": ["cloud", "aws", "azure", "gcp", "serverless", "cloud architect", "infrastructure"],
+      "job_titles": ["Cloud Architect", "Cloud Engineer", "Cloud Solutions Architect"],
+      "internship_titles": ["Cloud Engineering Intern", "Cloud Solutions Intern"],
+      "required_skills": ["aws", "azure", "gcp", "terraform", "kubernetes", "python"]
+    },
+    "Mobile Development": {
+      "icon": "📱",
+      "keywords": ["mobile", "android", "ios", "react native", "flutter", "swift", "kotlin"],
+      "job_titles": ["Mobile Developer", "Android Developer", "iOS Developer", "React Native Developer"],
+      "internship_titles": ["Mobile Development Intern", "Android Intern", "iOS Intern"],
+      "required_skills": ["swift", "kotlin", "react native", "flutter", "java", "objective-c"]
+    },
+    "Cybersecurity": {
+      "icon": "🔒",
+      "keywords": ["security", "cybersecurity", "infosec", "penetration", "encryption", "siem"],
+      "job_titles": ["Security Engineer", "Cybersecurity Analyst", "Security Architect", "Penetration Tester"],
+      "internship_titles": ["Security Intern", "Cybersecurity Intern", "Infosec Intern"],
+      "required_skills": ["linux", "python", "networking", "ethical hacking", "encryption"]
+    },
+    "Data Engineering": {
+      "icon": "⚡",
+      "keywords": ["data engineering", "etl", "pipeline", "spark", "hadoop", "data warehouse", "snowflake"],
+      "job_titles": ["Data Engineer", "ETL Developer", "Data Pipeline Engineer", "Analytics Engineer"],
+      "internship_titles": ["Data Engineering Intern", "ETL Intern", "Pipeline Development Intern"],
+      "required_skills": ["python", "sql", "spark", "kafka", "airflow", "hadoop"]
+    },
+    "Software Engineering": {
+      "icon": "💻",
+      "keywords": ["software engineer", "developer", "programming", "coding"],
+      "job_titles": ["Software Engineer", "Software Developer", "Engineer"],
+      "internship_titles": ["Software Engineering Intern", "Developer Intern"],
+      "required_skills": ["python", "java", "javascript", "git", "problem solving"]
+    }
+  },
+
+  "internship_keywords": [
+    "intern", "internship", "trainee", "graduate scheme", "student", "apprentice", "fresher", "entry-level"
+  ],
+
+  "specialization_mapping": {
+    "Full Stack Developer": [
+      "python", "javascript", "react", "node.js", "django", "fastapi", "sql", "mongodb"
+    ],
+    "Backend Developer": [
+      "python", "java", "c#", "django", "fastapi", "spring boot", "sql", "postgresql", "mysql"
+    ],
+    "Frontend Developer": [
+      "javascript", "typescript", "react", "vue.js", "angular", "html", "css", "tailwind"
+    ],
+    "Data Scientist": [
+      "python", "pandas", "numpy", "scikit-learn", "tensorflow", "machine learning", "data analysis", "jupyter"
+    ],
+    "Machine Learning Engineer": [
+      "python", "machine learning", "deep learning", "tensorflow", "pytorch", "scikit-learn", "nlp", "computer vision"
+    ],
+    "DevOps Engineer": [
+      "docker", "kubernetes", "aws", "azure", "gcp", "linux", "ci/cd", "jenkins", "terraform"
+    ],
+    "Cloud Architect": [
+      "aws", "azure", "gcp", "kubernetes", "docker", "terraform", "cloud"
+    ],
+    "Data Engineer": [
+      "python", "sql", "spark", "hadoop", "etl", "data pipeline", "kafka", "airflow"
+    ],
+    "General Developer": [
+      "problem solving", "programming", "software development"
+    ]
+  }
+}

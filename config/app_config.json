@@ -1,0 +1,95 @@
+{
+  "app_name": "AI Career Assistant",
+  "version": "2.0.0",
+  "description": "Resume analysis, vector search, ranked recommendations, skill gaps, roadmap, and interview prep",
+  
+  "ui_config": {
+    "page_title": "AI Career Assistant",
+    "layout": "wide",
+    "sidebar_header": "Profile Input",
+    "sidebar_sections": {
+      "resume": {
+        "label": "Upload Resume (PDF)",
+        "file_type": ["pdf"]
+      },
+      "consent": {
+        "label": "I consent to process this resume for recommendations and AI explanations."
+      }
+    },
+    "tabs": [
+      "Profile",
+      "Roadmap",
+      "Jobs",
+      "Internships",
+      "Domains",
+      "Interview"
+    ]
+  },
+
+  "constraints": {
+    "max_resume_mb": 5,
+    "resume_display_limit": 10,
+    "job_recommendations_limit": 50,
+    "top_skills_limit": 10,
+    "interview_questions_limit": 5,
+    "learning_resources_limit": 20
+  },
+
+  "scoring": {
+    "confidence_score": {
+      "skill_match_weight": 0.40,
+      "domain_match_weight": 0.25,
+      "goal_alignment_weight": 0.20,
+      "resource_score_weight": 0.15
+    },
+    "match_thresholds": {
+      "excellent": 80,
+      "good": 60,
+      "fair": 40,
+      "poor": 0
+    },
+    "color_codes": {
+      "excellent": "green",
+      "good": "yellow",
+      "fair": "orange",
+      "poor": "red"
+    }
+  },
+
+  "api_config": {
+    "adzuna": {
+      "enabled": true,
+      "base_url": "https://api.adzuna.com/v1/api/jobs",
+      "timeout": 20,
+      "default_country": "in",
+      "pages": 5,
+      "results_per_page": 50
+    }
+  },
+
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  
+  "inference_models": {
+    "gemini": {
+      "enabled": true,
+      "use_for": ["explanations", "roadmaps", "interview_prep"]
+    }
+  },
+
+  "text_processing": {
+    "skill_extraction": {
+      "min_skill_length": 2,
+      "word_boundary_matching": true
+    },
+    "resume_parsing": {
+      "first_n_lines_for_name": 15,
+      "first_n_lines_for_contact": 20,
+      "summary_max_chars": 500,
+      "max_education_entries": 5,
+      "max_experience_entries": 10,
+      "max_project_entries": 15,
+      "max_certification_entries": 20,
+      "max_language_entries": 10
+    }
+  }
+}

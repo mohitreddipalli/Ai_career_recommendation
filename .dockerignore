@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+chroma_db/
+app/chroma_db/
+app/backend/chroma_store/
+.refact/
+dist/
+build/

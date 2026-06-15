@@ -1,0 +1,201 @@
+title,company,location,skills_required,domain,stipend,duration
+AI/ML Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,8000,2 months
+Data Science Trainee,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,9000,3 months
+Backend Associate Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,10000,4 months
+Frontend Graduate Intern,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,11000,5 months
+Full Stack Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,12000,6 months
+DevOps Trainee,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,13000,2 months
+Cybersecurity Associate Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,14000,3 months
+Cloud Graduate Intern,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,15000,4 months
+Mobile Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,16000,5 months
+NLP Trainee,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,17000,6 months
+AI/ML Associate Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,18000,2 months
+Data Science Graduate Intern,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,19000,3 months
+Backend Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,20000,4 months
+Frontend Trainee,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,21000,5 months
+Full Stack Associate Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,22000,6 months
+DevOps Graduate Intern,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,8000,2 months
+Cybersecurity Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,9000,3 months
+Cloud Trainee,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,10000,4 months
+Mobile Associate Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,11000,5 months
+NLP Graduate Intern,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,12000,6 months
+AI/ML Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,13000,2 months
+Data Science Trainee,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,14000,3 months
+Backend Associate Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,15000,4 months
+Frontend Graduate Intern,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,16000,5 months
+Full Stack Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,17000,6 months
+DevOps Trainee,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,18000,2 months
+Cybersecurity Associate Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,19000,3 months
+Cloud Graduate Intern,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,20000,4 months
+Mobile Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,21000,5 months
+NLP Trainee,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,22000,6 months
+AI/ML Associate Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,8000,2 months
+Data Science Graduate Intern,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,9000,3 months
+Backend Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,10000,4 months
+Frontend Trainee,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,11000,5 months
+Full Stack Associate Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,12000,6 months
+DevOps Graduate Intern,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,13000,2 months
+Cybersecurity Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,14000,3 months
+Cloud Trainee,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,15000,4 months
+Mobile Associate Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,16000,5 months
+NLP Graduate Intern,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,17000,6 months
+AI/ML Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,18000,2 months
+Data Science Trainee,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,19000,3 months
+Backend Associate Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,20000,4 months
+Frontend Graduate Intern,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,21000,5 months
+Full Stack Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,22000,6 months
+DevOps Trainee,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,8000,2 months
+Cybersecurity Associate Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,9000,3 months
+Cloud Graduate Intern,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,10000,4 months
+Mobile Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,11000,5 months
+NLP Trainee,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,12000,6 months
+AI/ML Associate Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,13000,2 months
+Data Science Graduate Intern,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,14000,3 months
+Backend Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,15000,4 months
+Frontend Trainee,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,16000,5 months
+Full Stack Associate Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,17000,6 months
+DevOps Graduate Intern,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,18000,2 months
+Cybersecurity Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,19000,3 months
+Cloud Trainee,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,20000,4 months
+Mobile Associate Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,21000,5 months
+NLP Graduate Intern,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,22000,6 months
+AI/ML Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,8000,2 months
+Data Science Trainee,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,9000,3 months
+Backend Associate Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,10000,4 months
+Frontend Graduate Intern,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,11000,5 months
+Full Stack Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,12000,6 months
+DevOps Trainee,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,13000,2 months
+Cybersecurity Associate Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,14000,3 months
+Cloud Graduate Intern,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,15000,4 months
+Mobile Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,16000,5 months
+NLP Trainee,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,17000,6 months
+AI/ML Associate Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,18000,2 months
+Data Science Graduate Intern,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,19000,3 months
+Backend Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,20000,4 months
+Frontend Trainee,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,21000,5 months
+Full Stack Associate Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,22000,6 months
+DevOps Graduate Intern,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,8000,2 months
+Cybersecurity Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,9000,3 months
+Cloud Trainee,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,10000,4 months
+Mobile Associate Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,11000,5 months
+NLP Graduate Intern,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,12000,6 months
+AI/ML Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,13000,2 months
+Data Science Trainee,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,14000,3 months
+Backend Associate Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,15000,4 months
+Frontend Graduate Intern,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,16000,5 months
+Full Stack Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,17000,6 months
+DevOps Trainee,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,18000,2 months
+Cybersecurity Associate Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,19000,3 months
+Cloud Graduate Intern,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,20000,4 months
+Mobile Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,21000,5 months
+NLP Trainee,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,22000,6 months
+AI/ML Associate Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,8000,2 months
+Data Science Graduate Intern,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,9000,3 months
+Backend Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,10000,4 months
+Frontend Trainee,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,11000,5 months
+Full Stack Associate Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,12000,6 months
+DevOps Graduate Intern,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,13000,2 months
+Cybersecurity Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,14000,3 months
+Cloud Trainee,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,15000,4 months
+Mobile Associate Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,16000,5 months
+NLP Graduate Intern,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,17000,6 months
+AI/ML Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,18000,2 months
+Data Science Trainee,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,19000,3 months
+Backend Associate Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,20000,4 months
+Frontend Graduate Intern,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,21000,5 months
+Full Stack Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,22000,6 months
+DevOps Trainee,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,8000,2 months
+Cybersecurity Associate Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,9000,3 months
+Cloud Graduate Intern,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,10000,4 months
+Mobile Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,11000,5 months
+NLP Trainee,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,12000,6 months
+AI/ML Associate Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,13000,2 months
+Data Science Graduate Intern,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,14000,3 months
+Backend Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,15000,4 months
+Frontend Trainee,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,16000,5 months
+Full Stack Associate Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,17000,6 months
+DevOps Graduate Intern,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,18000,2 months
+Cybersecurity Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,19000,3 months
+Cloud Trainee,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,20000,4 months
+Mobile Associate Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,21000,5 months
+NLP Graduate Intern,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,22000,6 months
+AI/ML Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,8000,2 months
+Data Science Trainee,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,9000,3 months
+Backend Associate Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,10000,4 months
+Frontend Graduate Intern,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,11000,5 months
+Full Stack Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,12000,6 months
+DevOps Trainee,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,13000,2 months
+Cybersecurity Associate Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,14000,3 months
+Cloud Graduate Intern,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,15000,4 months
+Mobile Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,16000,5 months
+NLP Trainee,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,17000,6 months
+AI/ML Associate Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,18000,2 months
+Data Science Graduate Intern,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,19000,3 months
+Backend Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,20000,4 months
+Frontend Trainee,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,21000,5 months
+Full Stack Associate Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,22000,6 months
+DevOps Graduate Intern,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,8000,2 months
+Cybersecurity Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,9000,3 months
+Cloud Trainee,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,10000,4 months
+Mobile Associate Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,11000,5 months
+NLP Graduate Intern,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,12000,6 months
+AI/ML Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,13000,2 months
+Data Science Trainee,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,14000,3 months
+Backend Associate Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,15000,4 months
+Frontend Graduate Intern,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,16000,5 months
+Full Stack Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,17000,6 months
+DevOps Trainee,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,18000,2 months
+Cybersecurity Associate Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,19000,3 months
+Cloud Graduate Intern,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,20000,4 months
+Mobile Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,21000,5 months
+NLP Trainee,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,22000,6 months
+AI/ML Associate Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,8000,2 months
+Data Science Graduate Intern,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,9000,3 months
+Backend Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,10000,4 months
+Frontend Trainee,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,11000,5 months
+Full Stack Associate Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,12000,6 months
+DevOps Graduate Intern,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,13000,2 months
+Cybersecurity Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,14000,3 months
+Cloud Trainee,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,15000,4 months
+Mobile Associate Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,16000,5 months
+NLP Graduate Intern,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,17000,6 months
+AI/ML Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,18000,2 months
+Data Science Trainee,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,19000,3 months
+Backend Associate Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,20000,4 months
+Frontend Graduate Intern,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,21000,5 months
+Full Stack Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,22000,6 months
+DevOps Trainee,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,8000,2 months
+Cybersecurity Associate Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,9000,3 months
+Cloud Graduate Intern,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,10000,4 months
+Mobile Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,11000,5 months
+NLP Trainee,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,12000,6 months
+AI/ML Associate Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,13000,2 months
+Data Science Graduate Intern,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,14000,3 months
+Backend Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,15000,4 months
+Frontend Trainee,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,16000,5 months
+Full Stack Associate Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,17000,6 months
+DevOps Graduate Intern,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,18000,2 months
+Cybersecurity Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,19000,3 months
+Cloud Trainee,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,20000,4 months
+Mobile Associate Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,21000,5 months
+NLP Graduate Intern,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,22000,6 months
+AI/ML Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,8000,2 months
+Data Science Trainee,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,9000,3 months
+Backend Associate Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,10000,4 months
+Frontend Graduate Intern,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,11000,5 months
+Full Stack Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,12000,6 months
+DevOps Trainee,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,13000,2 months
+Cybersecurity Associate Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,14000,3 months
+Cloud Graduate Intern,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,15000,4 months
+Mobile Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,16000,5 months
+NLP Trainee,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,17000,6 months
+AI/ML Associate Intern,TechNova,Bangalore,"Python,Machine Learning,Pandas,NumPy,Scikit-learn",AI/ML,18000,2 months
+Data Science Graduate Intern,DataBridge,Hyderabad,"Python,SQL,Statistics,Tableau,Pandas",Data Science,19000,3 months
+Backend Intern,CloudCore,Pune,"Python,FastAPI,PostgreSQL,Docker,REST API",Backend,20000,4 months
+Frontend Trainee,SkillForge,Mumbai,"JavaScript,React,HTML,CSS,TypeScript",Frontend,21000,5 months
+Full Stack Associate Intern,NextStack,Delhi,"React,Node.js,Python,SQL,Docker",Full Stack,22000,6 months
+DevOps Graduate Intern,BrightApps,Chennai,"Linux,Docker,Kubernetes,AWS,CI/CD",DevOps,8000,2 months
+Cybersecurity Intern,SecurePath,Remote,"Linux,Networking,Python,Security,SIEM",Cybersecurity,9000,3 months
+Cloud Trainee,InsightWorks,Noida,"AWS,Azure,Docker,Kubernetes,Terraform",Cloud,10000,4 months
+Mobile Associate Intern,CodeCraft,Gurugram,"Java,Kotlin,Firebase,REST API,Git",Mobile,11000,5 months
+NLP Graduate Intern,CareerLabs,Kolkata,"Python,NLP,Transformers,PyTorch,spaCy",NLP,12000,6 months
